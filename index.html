@@ -427,7 +427,15 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--mute);border-top:1px soli
 .rnote .by{display:block;margin-top:6px;font-size:13.5px;color:var(--mute)}
 .rnote a{color:var(--green);text-underline-offset:3px}
 .fb-strip.js-scroll{overflow-x:auto;scrollbar-width:none;cursor:grab}.fb-strip.js-scroll::-webkit-scrollbar{display:none}.fb-strip.js-scroll .fb-track{animation:none}
-.team{margin:20px 0 0;font-size:15px;color:var(--sub,#4E5853)}.team a{color:var(--green);font-weight:700;margin-left:6px;text-underline-offset:3px}
+.team-card{display:flex;align-items:center;gap:16px;margin:24px 0 0;padding:14px 18px;border:1px solid var(--line-2);border-radius:12px;background:var(--bg);color:inherit;text-decoration:none;transition:border-color .2s,background .2s}
+.team-card:hover{border-color:var(--green);background:var(--green-bg)}
+.team-card img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:center top;flex:none}
+.team-card .tc-txt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.team-card .tc-k{font-size:13px;color:var(--green);font-weight:700}
+.team-card b{font-size:17px}
+.team-card .tc-d{font-size:14px;color:var(--sub,#4E5853)}
+.team-card .tc-go{font-size:15px;font-weight:700;color:var(--green);white-space:nowrap}
+@media (max-width:560px){.team-card{flex-wrap:wrap}.team-card .tc-go{flex-basis:100%;text-align:right}}
 
 /* 28차: 출강 사례 글 카드·후기 묶음 */
 .track article.txtcase .ph{background:var(--bg-2)}
@@ -606,7 +614,7 @@ p,dd,li,blockquote,figcaption,.meta,h1,h2,h3,summary{text-wrap:balance}
     <nav aria-label="주요 메뉴">
       <a href="#programs">교육 과정</a>
       <a href="#cases">출강 사례</a>
-      <a href="#people">강사</a>
+      <a href="people.html">연구소 사람들</a>
       <a href="#insight">주제별 Q&amp;A</a>
       <a href="#greysoop">그레이숲풀</a>
     </nav>
@@ -748,7 +756,7 @@ p,dd,li,blockquote,figcaption,.meta,h1,h2,h3,summary{text-wrap:balance}
         <span class="label rv"><span class="sec">§ 04</span>연구소·강사 소개</span>
         <h2 class="rv">아바라연구소와 박혜림 강사</h2>
         <p class="lead rv">아바라연구소는 '나(我)를 깊게 바라보고 성찰하는 연구소'라는 뜻을 담은 이름입니다. TA교류분석 전문강사 박혜림이 소장을 맡아, 나를 이해하는 데서 시작해 함께 일하는 방식까지 이어지는 심리·소통 교육을&nbsp;합니다.</p>
-        <p class="team"><a href="people.html">연구소 구성원 소개 →</a></p>
+        <a class="team-card" href="people.html"><img src="게시용/프로필사진/프로필_류광선.jpg" alt="" width="72" height="72" loading="lazy"><span class="tc-txt"><span class="tc-k">함께하는 강사</span><b>류광선 부소장</b><span class="tc-d">MBTI · 에니어그램<br>어세스타 글로벌 MBTI&nbsp;전문가</span></span><span class="tc-go">연구소 사람들 보기&nbsp;→</span></a>
       </div>
       <dl class="facts rv">
         <dt>자격</dt><dd>교류분석(TA) 전문강사 1급 · TA 성격프로파일 분석사 · <span style="white-space:nowrap">MBTI 중급(Form Q)</span></dd>
