@@ -610,6 +610,9 @@ p,dd,li,blockquote,figcaption,.meta,h1,h2,h3,summary{text-wrap:balance}
 @media (max-width:860px){.topics ul{grid-template-columns:1fr 1fr}.topics li:nth-child(3){border-left:0}.topics li:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:480px){.topics ul{grid-template-columns:1fr}.topics li+li{border-left:0;border-top:1px solid var(--line)}}
 .check-more{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.check-more span{font-size:14px;color:#B9D3C4}
+.team-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.team-cards .team-card{margin:0}
+.team-more{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:700;color:var(--green);text-decoration:none;font-size:15px}.team-more:hover{text-decoration:underline}
+@media (max-width:560px){.team-cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -764,7 +767,7 @@ p,dd,li,blockquote,figcaption,.meta,h1,h2,h3,summary{text-wrap:balance}
         <span class="label rv"><span class="sec">§ 04</span>연구소·강사 소개</span>
         <h2 class="rv">아바라연구소와 박혜림 강사</h2>
         <p class="lead rv">아바라연구소는 '나(我)를 깊게 바라보고 성찰하는 연구소'라는 뜻을 담은 이름입니다. TA교류분석 전문강사 박혜림이 소장을 맡아, 나를 이해하는 데서 시작해 함께 일하는 방식까지 이어지는 심리·소통 교육을&nbsp;합니다.</p>
-        <a class="team-card" href="people.html"><img src="게시용/프로필사진/프로필_류광선.jpg" alt="" width="72" height="72" loading="lazy"><span class="tc-txt"><span class="tc-k">함께하는 강사</span><b>류광선 부소장</b><span class="tc-d">MBTI · 에니어그램<br>어세스타 글로벌 MBTI&nbsp;전문가</span></span><span class="tc-go">연구소 사람들 보기&nbsp;→</span></a>
+        <div class="team-cards"><a class="team-card" href="people.html"><img src="게시용/프로필사진/프로필_박혜림.jpg" alt="" width="72" height="72" loading="lazy"><span class="tc-txt"><span class="tc-k">소장</span><b>박혜림</b><span class="tc-d">TA교류분석 · 드라이버<br>번아웃 예방 · 소통</span></span></a><a class="team-card" href="people.html"><img src="게시용/프로필사진/프로필_류광선.jpg" alt="" width="72" height="72" loading="lazy"><span class="tc-txt"><span class="tc-k">부소장</span><b>류광선</b><span class="tc-d">MBTI · 에니어그램<br>어세스타 글로벌 MBTI&nbsp;전문가</span></span></a></div><a class="team-more" href="people.html">연구소 사람들 보기&nbsp;→</a>
       </div>
       <dl class="facts rv">
         <dt>자격</dt><dd>교류분석(TA) 전문강사 1급 · TA 성격프로파일 분석사 · <span style="white-space:nowrap">MBTI 중급(Form Q)</span></dd>
@@ -962,7 +965,7 @@ $$('.tick').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAt
 
 // 시그니처
 const P=[
- {n:'01',img:'게시용/사진/과정_팀튜닝.jpg',c:'대표 과정',t:'팀 심리 튜닝 워크숍',h:'2~3시간',fit:'팀빌딩·조직활성화, 워크숍 형태 요청',org:'협업 마찰로 생기는 재작업·지연을 줄이고, 팀 단위 실행력을 되살립니다',get:"나의 스트레스 패턴과 대처 약속을 적은 '드라이버 라이선스', 팀이 함께 정한 '팀 튜닝 협약서'",ph:'L통신사 후기 사진 · 검사지·팀 협약 장면',more:'https://www.weebur.com/products/O9Z2J8SEYQ',rv:{by:'현장 후기 · L통신사 8개 팀 심리 튜닝 워크숍 (2026년 3월)',url:'https://blog.naver.com/graceful-rest/224206624944'}},
+ {n:'01',img:'게시용/사진/과정_팀튜닝.jpg',c:'대표 과정',t:'팀 심리 튜닝 워크숍',h:'2~3시간',fit:'팀빌딩·조직활성화, 워크숍 형태 요청',org:'협업 마찰로 생기는 재작업·지연을 줄이고, 팀 단위 실행력을 되살립니다',get:"나의 스트레스 패턴과 대처 약속을 적은 '드라이버 라이선스', 팀이 함께 정한 '팀 튜닝 협약서'",ph:'L통신사 후기 사진 · 검사지·팀 협약 장면',more:'team-tuning.html',rv:{by:'현장 후기 · L통신사 8개 팀 심리 튜닝 워크숍 (2026년 3월)',url:'https://blog.naver.com/graceful-rest/224206624944'}},
  {n:'02',img:'게시용/사진/과정_호심술.jpg',c:'스트레스 · 번아웃 · 마음건강',t:'회복탄력성을 키우는 호심(心)술',h:'2·3시간',fit:'번아웃 예방, 감정노동·교대근무 직군',org:'출근은 했지만 몰입이 떨어지는 손실과 소진을 미리 막습니다',get:'나의 소진 자가체크 결과와 자리에서 바로 쓰는 회복 루틴',ph:'자가체크·몸 회복 활동 장면',rv:{by:'현장 후기 · 금융 공공기관 스트레스 완화 연수 (2026년 6월)',url:'https://blog.naver.com/graceful-rest/224324987278'}},
  {n:'03',img:'게시용/사진/과정_드라이버.jpg',c:'소통 · 관계 · 갈등관리',t:'드라이버 스마트 커뮤니케이션',h:'2시간',fit:'상사·동료와 반복되는 마찰, 스타일 충돌',org:'반복되는 마찰을 조율하는 시간을 줄이고, 갈등을 미리 막습니다',get:'상대 유형별 대화 전략 세트',ph:'드라이버 머리띠를 쓰고 대화하는 장면',rv:{by:'현장 후기 · 시청 공무원 드라이버 활용 교육 (2026년 11월)',url:'https://blog.naver.com/graceful-rest/224482458402'}},
  {n:'04',img:'게시용/사진/과정_전략시뮬.jpg',c:'팀빌딩 · 리더십',t:'전략 시뮬레이션 팀빌딩',h:'2시간',fit:'팀빌딩, 워크숍·연수 프로그램',org:'서로의 몫을 인정하는 협업으로, 정보 공유와 의사결정이 빨라집니다',get:'내 몫과 동료의 몫을 함께 인정해 본 경험, 팀이 함께 지킬 협업 약속',ph:'조별로 머리를 맞댄 장면',rv:{by:'현장 후기 · S의료기기 회사 갈등관리 팀빌딩 (2026년 8월)',url:'https://blog.naver.com/graceful-rest/224395273648'}},
@@ -971,7 +974,7 @@ const P=[
 ];
 const tabs=$('#tabs'), wrap=$('#panelWrap');
 P.forEach((p,i)=>{const li=document.createElement('li');li.innerHTML=`<button role="tab" id="tab${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}"><span class="n">${p.n}</span><span class="t">${p.t}<small>${p.c}</small></span><span class="h">${p.h}</span></button>`;tabs.appendChild(li);});
-const show=i=>{const p=P[i];$$('#tabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;});wrap.innerHTML=`<div class="panel"><div class="ph${p.img?' photo':''}" role="img" aria-label="${p.t} 진행 사진" style="background-image:url('${p.img}');background-position:center"><span>사진 자리 · ${p.ph}</span></div><span class="cat">${p.c}</span><h3>${p.t}</h3><dl><dt>이런 요청에</dt><dd>${p.fit}</dd><dt>시간</dt><dd>${p.h}</dd><dt>남는 것</dt><dd>${p.get}</dd>${p.org?`<dt>조직에는</dt><dd>${p.org}</dd>`:""}</dl>${p.rv?`<div class="rnote">${p.rv.q?`<p>"${p.rv.q}"</p>`:""}<span class="by">${p.rv.by} · <a href="${p.rv.url}" target="_blank" rel="noopener">블로그 후기 보기 →</a></span></div>`:""}<a class="btn solid ask-course" href="#contact" data-i="${i}">이 과정 문의 <span class="ar">→</span></a>${p.more?`<a class="btn line" href="${p.more}" target="_blank" rel="noopener" style="margin:24px 0 0 8px">워크숍 자세히 보기</a>`:""}</div>`;};
+const show=i=>{const p=P[i];$$('#tabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;});wrap.innerHTML=`<div class="panel"><div class="ph${p.img?' photo':''}" role="img" aria-label="${p.t} 진행 사진" style="background-image:url('${p.img}');background-position:center"><span>사진 자리 · ${p.ph}</span></div><span class="cat">${p.c}</span><h3>${p.t}</h3><dl><dt>이런 요청에</dt><dd>${p.fit}</dd><dt>시간</dt><dd>${p.h}</dd><dt>남는 것</dt><dd>${p.get}</dd>${p.org?`<dt>조직에는</dt><dd>${p.org}</dd>`:""}</dl>${p.rv?`<div class="rnote">${p.rv.q?`<p>"${p.rv.q}"</p>`:""}<span class="by">${p.rv.by} · <a href="${p.rv.url}" target="_blank" rel="noopener">블로그 후기 보기 →</a></span></div>`:""}<a class="btn solid ask-course" href="#contact" data-i="${i}">이 과정 문의 <span class="ar">→</span></a>${p.more?`<a class="btn line" href="${p.more}" style="margin:24px 0 0 8px">워크숍 자세히 보기</a>`:""}</div>`;};
 $$('#tabs button').forEach((b,i)=>{b.addEventListener('click',()=>{show(i);if(innerWidth<=860)wrap.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});});b.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const k=(i+(e.key==='ArrowDown'?1:-1)+P.length)%P.length;$('#tab'+k).focus();show(k);}});});
 show(0);
 
