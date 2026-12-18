@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>간편 점검 | 교육 찾기 · 번아웃 지수 · 직무 스트레스 지수 | 아바라연구소</title>
+<link rel="canonical" href="https://abaralab.com/check.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="아바라연구소">
+<meta property="og:title" content="간편 점검 | 교육 찾기 · 번아웃 지수 · 직무 스트레스 지수 | 아바라연구소">
+<meta property="og:description" content="우리 조직에 맞는 교육 주제를 찾아보는 간편 점검과, 번아웃 평가 도구(BAT) 공식 한국어판 단축형으로 보는 나의 번아웃 지수, 한국산업안전보건공단 단축형(KOSS-SF2)으로 보는 직무 스트레스 지수. 답은 저장되지 않습니다.">
+<meta property="og:url" content="https://abaralab.com/check.html">
+<meta property="og:image" content="https://abaralab.com/%EA%B2%8C%EC%8B%9C%EC%9A%A9/%EC%82%AC%EC%A7%84/%EC%B2%AB%ED%99%94%EB%A9%B4_%EA%B0%95%EC%9D%98%EC%9E%A5.jpg">
+<meta name="description" content="우리 조직에 맞는 교육 주제를 찾아보는 간편 점검과, 번아웃 평가 도구(BAT) 공식 한국어판 단축형으로 보는 나의 번아웃 지수, 한국산업안전보건공단 단축형(KOSS-SF2)으로 보는 직무 스트레스 지수. 답은 저장되지 않습니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=EB+Garamond:ital,wght@1,400;1,500&display=swap">
+<style>:root{--bg:#fff;--bg-2:#F5F6F5;--ink:#17201C;--sub:#4E5853;--mute:#737C77;--line:#E2E5E3;--line-2:#C9CECB;--green:#2B5240;--green-2:#3C6B55;--green-bg:#E7EFEA;--amber:#B9782F;--red:#A2453A;--serif:"Noto Serif KR","Apple Myungjo","Batang",serif;--cw:80px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+a{color:inherit}.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+header{border-bottom:1px solid var(--line)}header .wrap{max-width:960px;display:flex;justify-content:space-between;align-items:center;min-height:64px}
+.logo{font-family:var(--serif);font-weight:700;font-size:19px;text-decoration:none}
+.back{font-weight:700;color:var(--green);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(28px,4vw,38px);line-height:1.3}
+.label{display:block;font-size:14px;font-weight:700;color:var(--green);margin-bottom:12px}
+.lead{color:var(--sub);font-size:17px;margin:14px 0 0}
+main{padding:44px 0 40px}
+p{margin:0 0 12px}
+/* 탭 */
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);margin:36px 0 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.tab{text-align:left;border:0;background:none;padding:16px 18px 18px;transition:background .15s;cursor:pointer;font:inherit;color:var(--mute);min-height:44px}
+.tab+.tab{border-left:1px solid var(--line)}
+.tab b{display:block;font-family:var(--serif);font-size:19px;font-weight:700}.tab span{display:block;font-size:14px;margin-top:2px}
+.tab[aria-selected="true"]{color:var(--ink);background:var(--green-bg)}.tab[aria-selected="false"]:hover{background:var(--bg-2)}
+.tab:hover b{color:var(--green)}
+.panel{margin-top:26px}
+.intro{color:var(--sub);font-size:16px;margin:0}
+/* 검사지 표: 응답 이름은 머리줄에 한 번 */
+.shd{display:grid;grid-template-columns:34px 1fr calc(var(--k)*var(--cw));margin-top:22px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line-2);position:sticky;top:0;background:#fff;z-index:2}
+.shd div{display:grid;grid-template-columns:repeat(var(--k),1fr)}
+.shd div span{display:flex;align-items:flex-end;justify-content:center;text-align:center;font-size:13px;line-height:1.35;color:var(--sub);font-weight:600;padding:10px 4px 9px}
+.shd>span:nth-child(2){font-size:13px;color:var(--sub);font-weight:600;align-self:end;padding-bottom:9px}
+ol.qs{list-style:none;margin:0;padding:0;counter-reset:q;border-bottom:1px solid var(--line-2)}
+ol.qs>li{counter-increment:q;display:grid;grid-template-columns:34px 1fr calc(var(--k)*var(--cw));align-items:center;padding:12px 0;border-top:1px solid var(--line);transition:background .2s}
+ol.qs>li:first-child{border-top:0}
+ol.qs>li::before{content:counter(q);font-size:15px;color:var(--mute);padding-left:6px}
+ol.qs>li:has(input:checked){background:#F6F9F7}ol.qs>li:has(input:checked)::before{color:var(--green);font-weight:700}
+.qt{margin:0;padding-right:14px;font-weight:500;line-height:1.6}
+.opts{display:grid;grid-template-columns:repeat(var(--k),1fr);margin:0;padding:0;border:0}
+.opts legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.opts label{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;min-height:44px}
+.opts input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opts label::before{content:"";width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line-2);background:#fff;transition:border-color .15s,background .15s}
+.opts label:has(input:checked)::before{background:var(--green);border-color:var(--green);box-shadow:inset 0 0 0 4px #fff}
+.opts label:hover::before{border-color:var(--green)}
+.opts span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.opts label:has(input:focus-visible)::before{outline:3px solid var(--green-2);outline-offset:2px}
+.go{margin-top:24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:3px;font:inherit;font-weight:700;text-decoration:none;border:1px solid var(--green);cursor:pointer}
+.btn.solid{background:var(--green);color:#fff}.btn.line{background:#fff;color:var(--green)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.left{font-size:14.5px;color:var(--mute)}
+/* 결과지: 칠한 상자 대신 줄로 나눈 지면 */
+.result{margin-top:32px;padding:20px 0 22px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line-2)}
+.result[hidden]{display:none}
+.result .tag{display:block;font-size:14px;font-weight:700;color:var(--sub)}
+.result h3{font-size:22px;line-height:1.45;margin:4px 0 10px}
+.result.green .tag{color:var(--green)}.result.amber .tag{color:var(--amber)}.result.red .tag{color:var(--red)}
+.meter{position:relative;height:8px;margin:18px 0 6px;background:linear-gradient(90deg,#9FC2AE 0 38.25%,#E6C59A 38.25% 48.75%,#DDA39A 48.75% 100%)}
+.meter i{position:absolute;top:-6px;width:2px;height:20px;background:var(--ink);transform:translateX(-50%)}
+.scale{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute)}
+.sex{border:0;margin:16px 0 0;padding:0;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.sex legend{float:left;font-weight:600;margin-right:6px;padding:0}
+.sex label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.sex input{width:20px;height:20px;accent-color:var(--green);margin:0}
+.sex small{flex-basis:100%;color:var(--mute);font-size:13.5px;margin-top:-6px}
+.dom{width:100%;border-collapse:collapse;margin:16px 0 4px;font-size:15px}
+.dom th,.dom td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.dom thead th{font-size:13px;color:var(--sub);font-weight:600;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.dom thead th:last-child,.dom td:last-child{white-space:nowrap}.dom td.num{white-space:nowrap}
+.dom th small{display:block;color:var(--mute);font-size:13px;line-height:1.5;font-weight:400;margin-top:2px}.dom tbody th{font-weight:600}
+.dom tr.hi td:last-child{font-weight:700;color:var(--amber)}
+.result .sm{font-size:14.5px;color:var(--sub);margin-top:14px}
+.result .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.note{margin-top:30px;font-size:14px;color:var(--sub);line-height:1.7}
+.note p{margin:0 0 6px}
+footer{padding:28px 0 60px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+/* 휴대폰: 머리줄 대신 문항마다 응답 이름 */
+@media (max-width:700px){
+ .shd{display:none}ol.qs{border-top:1px solid var(--ink);margin-top:18px}ol.qs>li:first-child{border-top:0}
+ ol.qs>li{grid-template-columns:26px 1fr;align-items:start;padding:16px 4px 12px 0}
+ ol.qs>li::before{padding-left:2px;line-height:1.6}
+ .qt{padding-right:0;margin-bottom:10px}
+ .opts{grid-column:2}
+ .opts label{justify-content:flex-start}
+ .opts span{position:static;width:auto;height:auto;clip:auto;overflow:visible;display:block;text-align:center;margin-top:5px;font-size:12.5px;line-height:1.3;color:var(--mute);max-width:4.3em}
+ .opts input:checked+span{color:var(--green);font-weight:700}
+}
+@media (max-width:560px){.tabs{grid-template-columns:1fr}.tab+.tab{border-left:0;border-top:1px solid var(--line)}.tab{padding:13px 12px 14px}.tab b{font-size:17px}.tab span{font-size:13px}.dom{font-size:14px}.dom th,.dom td{padding:9px 8px 9px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">아바라연구소</a><a class="back" href="index.html#check">← 메인으로</a></div></header>
+<main><div class="wrap">
+  <span class="label">간편 점검</span>
+  <h1>지금 우리에게 필요한 것을<br>짧게 짚어 봅니다</h1>
+  <p class="lead">답은 저장되지 않고, 이 화면에서만 계산됩니다.</p>
+
+  <div class="tabs" role="tablist" aria-label="점검 고르기">
+    <button class="tab" role="tab" id="t-org" aria-controls="p-org" aria-selected="true"><b>우리 조직에 맞는 교육 찾기</b><span>교육을 고르는 담당자라면 · 8문항</span></button>
+    <button class="tab" role="tab" id="t-bat" aria-controls="p-bat" aria-selected="false"><b>나의 번아웃 지수</b><span>일하는 나를 돌아보고 싶다면 · 12문항</span></button>
+    <button class="tab" role="tab" id="t-job" aria-controls="p-job" aria-selected="false"><b>직무 스트레스 지수</b><span>일하는 환경을 살펴보고 싶다면 · 24문항</span></button>
+  </div>
+
+  
+  <section class="panel" id="p-org" role="tabpanel" aria-labelledby="t-org">
+    <p class="intro">요즘 우리 팀 모습에 가까운 만큼 골라&nbsp;주세요.</p>
+    <ol class="qs" id="orgQs"></ol>
+    <div class="go"><button class="btn solid" id="orgGo" disabled>결과 보기</button><span class="left" id="orgLeft"></span></div>
+    <div class="result" id="orgRes" hidden aria-live="polite"></div>
+    <div class="note"><p>이 점검은 교육 주제를 고르기 위한 참고용이며, 개인의 상태를 판단하지&nbsp;않습니다.</p></div>
+  </section>
+
+  
+  <section class="panel" id="p-bat" role="tabpanel" aria-labelledby="t-bat" hidden>
+    <p class="intro">다음은 여러분들이 직장에서 어떠한 경험을 하고 그에 대하여 어떻게 느끼는지에 관한 질문입니다. 여러분이 자주 느끼는 정도에 따라 골라&nbsp;주십시오.</p>
+    <ol class="qs" id="batQs"></ol>
+    <div class="go"><button class="btn solid" id="batGo" disabled>결과 보기</button><span class="left" id="batLeft"></span></div>
+    <div class="result" id="batRes" hidden aria-live="polite"></div>
+    <div class="note">
+      <p>이 점검은 번아웃 평가 도구 BAT(Burnout Assessment Tool)의 공식 한국어판 중 단축형 12문항입니다. 문항은 원문 그대로&nbsp;실었습니다.</p>
+      <p>출처: Schaufeli, W.B., De Witte, H. &amp; Desart, S. (2019). Burnout Assessment Tool (BAT) - Test Manual. KU&nbsp;Leuven. · <a href="https://burnoutassessmenttool.be/handleiding_vragenlijst_eng/" target="_blank" rel="noopener">BAT 공식 사이트</a></p>
+      <p>결과 구간은 BAT 사용자 설명서(2.0)의 벨기에 직장인 기준이며, 한국 기준은 아직&nbsp;없습니다. 마음 상태를 더 살펴보고 싶으시면 <a href="https://www.mentalhealth.go.kr/portal/mdexmnDtl/mdexmnTypeList.do" target="_blank" rel="noopener">국가정신건강정보포털 자가검진</a>도 이용해&nbsp;보세요.</p>
+    </div>
+  </section>
+
+  
+  <section class="panel" id="p-job" role="tabpanel" aria-labelledby="t-job" hidden>
+    <p class="intro">아래 설문은 귀하의 직무수행 과정에서 나타난 직무스트레스 수준을 평가하기 위한 것입니다. 최근 한 달 동안의 느낌과 경험을 토대로 응답하여 주시기&nbsp;바랍니다.</p>
+    <fieldset class="sex"><legend>비교 기준</legend><label><input type="radio" name="jsex" value="m">남성</label><label><input type="radio" name="jsex" value="f">여성</label><small>공단의 한국 근로자 참고치가 성별로 나뉘어 있어 고르게 되어 있습니다.</small></fieldset>
+    <ol class="qs" id="jobQs"></ol>
+    <div class="go"><button class="btn solid" id="jobGo" disabled>결과 보기</button><span class="left" id="jobLeft"></span></div>
+    <div class="result" id="jobRes" hidden aria-live="polite"></div>
+    <div class="note">
+      <p>이 점검은 한국산업안전보건공단 KOSHA GUIDE E-G-2-2025 「직무스트레스로 인한 건강장해 예방 기술지원규정」의 한국인 직무스트레스요인 평가도구 단축형2(KOSS-SF2, 24문항)입니다. 문항과 계산법, 참고치(별표3·별표5)는 원문 그대로&nbsp;사용했습니다.</p>
+      <p>원 도구: 장세진 외(2004), 한국인 직무스트레스 측정도구의 개발 및 표준화 연구. 한국산업안전보건공단 산업안전보건연구원. · <a href="https://www.kosha.or.kr" target="_blank" rel="noopener">한국산업안전보건공단</a></p>
+    </div>
+  </section>
+</div></main>
+<footer><div class="wrap">아바라연구소 · 소장 박혜림 · abara_lab@naver.com · <a href="privacy.html">개인정보 처리방침</a></div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const ASK='index.html';
+// 탭
+const tabs=[...document.querySelectorAll('.tab')];
+const show=id=>{tabs.forEach(t=>{const on=t.id===id;t.setAttribute('aria-selected',String(on));document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});history.replaceState(null,'',{'t-bat':'#burnout','t-job':'#job'}[id]||'#org');};
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.id)));
+if(location.hash==='#burnout')show('t-bat');if(location.hash==='#job')show('t-job');
+
+// 문항 그리기
+const build=(ol,items,labels,name)=>{ol.style.setProperty('--k',labels.length);ol.insertAdjacentHTML('beforebegin',`<div class="shd" aria-hidden="true" style="--k:${labels.length}"><span></span><span>문항</span><div>${labels.map(l=>`<span>${l}</span>`).join('')}</div></div>`);items.forEach((q,i)=>{const li=document.createElement('li');
+  li.innerHTML=`<p class="qt" id="${name}q${i}">${q.t}</p><fieldset class="opts" aria-labelledby="${name}q${i}"><legend>${q.t}</legend>${labels.map((l,k)=>`<label><input type="radio" name="${name}${i}" value="${k}"><span>${l}</span></label>`).join('')}</fieldset>`;ol.appendChild(li);});};
+const watch=(name,n,btn,left)=>{const upd=()=>{const done=[...Array(n).keys()].filter(i=>document.querySelector(`input[name="${name}${i}"]:checked`)).length;btn.disabled=done<n;left.textContent=done<n?`${n-done}문항 남았습니다`:'';};document.addEventListener('change',e=>{if(e.target.name&&e.target.name.startsWith(name))upd();});upd();};
+const val=(name,i)=>+document.querySelector(`input[name="${name}${i}"]:checked`).value;
+
+// ① 우리 조직에 맞는 교육 찾기 (아바라연구소 자체 문항)
+const ORG=[
+ {t:'"괜찮다"고 말하지만 지쳐 보이는 사람이 많다.',k:'burnout'},
+ {t:'회의가 끝나도 하지 못한 말이 남아 있는 것 같다.',k:'comm'},
+ {t:'새로 온 사람이 많거나, 서로 일하는 방식을 아직 잘 모른다.',k:'mbti'},
+ {t:'책임감 강한 사람일수록 혼자 떠안다가 먼저 지친다.',k:'ta'},
+ {t:'쉬는 날에도 일 생각을 놓지 못한다는 이야기가 자주 들린다.',k:'burnout'},
+ {t:'같은 말을 서로 다르게 받아들여 부딪히는 일이 되풀이된다.',k:'comm'},
+ {t:'딱딱한 강의보다 함께 웃으며 가까워지는 시간이 필요하다.',k:'mbti'},
+ {t:'"빨리", "완벽하게", "알아서" 같은 말이 팀 분위기를 만든다.',k:'ta'}];
+const TOPIC={
+ burnout:{n:'번아웃 예방',h:'지친 마음을 미리 알아차리는 시간',d:'소진이 깊어지기 전에, 나를 몰아붙이는 습관을 살피고 회복하는 방법을 함께 찾는 교육입니다.',u:'burnout.html'},
+ comm:{n:'소통·갈등 관리',h:'같은 말을 다르게 듣는 이유를 알아보는 시간',d:'서로의 소통 방식을 확인하고, 다음에 할 말까지 정해 보는 교육입니다.',u:'communication.html'},
+ ta:{n:'TA 드라이버',h:'나도 모르게 서두르고 떠안는 습관을 돌아보는 시간',d:'각자의 일하는 습관을 검사로 확인하고, 팀이 일을 나누는 방식까지 이어 보는 교육입니다.',u:'ta-drivers.html'},
+ mbti:{n:'MBTI 팀빌딩',h:'서로를 알아 가며 가까워지는 시간',d:'서로의 성향을 맞혀 보고 왜 다르게 일하는지 이야기 나누는 체험형 교육입니다.',u:'mbti-team-building.html'}};
+build($('#orgQs'),ORG,['전혀 아니다','조금 그렇다','꽤 그렇다','매우 그렇다'],'o');
+watch('o',ORG.length,$('#orgGo'),$('#orgLeft'));
+const askUrl=t=>`${ASK}?topic=${encodeURIComponent(t+' 교육 문의')}#contact`;
+$('#orgGo').addEventListener('click',()=>{const sc={burnout:0,comm:0,ta:0,mbti:0};ORG.forEach((q,i)=>sc[q.k]+=val('o',i));
+  const max=Math.max(...Object.values(sc)),r=$('#orgRes');let html;
+  if(max<=2){html=`<span class="tag">추천 결과</span><h3>지금 우리 조직은 비교적 안정된 편으로 보입니다</h3><p>서로를 더 알아 가는 가벼운 체험부터 시작해 보셔도&nbsp;좋습니다.</p><div class="btns"><a class="btn solid" href="${TOPIC.mbti.u}">MBTI 팀빌딩 교육 보기</a><a class="btn line" href="courses.html">전체 과정 보기</a></div>`;}
+  else{const top=Object.keys(sc).filter(k=>sc[k]===max).map(k=>TOPIC[k]);
+   html=`<span class="tag">추천 결과</span>`+top.map(t=>`<h3>지금 우리 조직에는 <b>${t.h}</b>이 먼저 필요해 보입니다</h3><p>${t.d}</p><div class="btns"><a class="btn solid" href="${t.u}">${t.n} 교육 보기</a><a class="btn line" href="${askUrl(t.n)}">이 주제로 문의하기</a></div>`).join('<hr style="border:0;border-top:1px solid var(--line-2);margin:22px 0 14px">');}
+  r.className='result';r.innerHTML=html;r.hidden=false;r.scrollIntoView({behavior:'smooth',block:'nearest'});});
+
+// ② BAT 공식 한국어판 단축형(BAT-12, 직무용) - 문항·선택지 원문 그대로, 1~5점, 12문항 평균
+const BAT=['직장에서 나는 정신적으로 지친다','퇴근 후, 기운을 회복하는 것은 어렵다','직장에서 나는 체력적으로 지친다',
+ '나는 내 일에 대한 열정을 찾기 위해 고군분투한다','나는 내가 하는 업무가 정말 싫다','나는 내 업무가 다른 사람에게 어떠한 의미가 있을 지에 대해서 냉소적이다',
+ '나는 직장에서 한 가지 일에 집중하는 것이 힘들다','난 일을 할 때, 집중하기가 힘들다','나는 직장에서 다른 일에 신경 쓰다가 실수를 하곤 한다',
+ '직장에서 나는 내 감정을 다스릴 수가 없다','직장에서 내가 감정적으로 어떤 반응을 하는지 인식하지 못한다','직장에서 나는 뜻하지 않게 과하게 반응하곤 한다'].map(t=>({t}));
+build($('#batQs'),BAT,['전혀 아니다','거의 그렇지 않다','가끔 그렇다','종종 그렇다','항상 그렇다'],'b');
+watch('b',BAT.length,$('#batGo'),$('#batLeft'));
+$('#batGo').addEventListener('click',()=>{let s=0;BAT.forEach((q,i)=>s+=val('b',i)+1);const m=Math.round(s/BAT.length*100)/100;
+  // 직장인 기준(BAT 사용자 설명서 2.0, BAT-12 총점): 1.00-2.53 / 2.54-2.95 / 2.96-5.00
+  const lv=m<=2.53?'green':m<=2.95?'amber':'red';
+  const T={green:{tag:'초록 · 여유 있음',h:'지금은 비교적 여유가 있는 편입니다',d:'지금의 여유를 지키는 방법을 미리 알아 두면, 바쁜 시기가 와도 덜 흔들립니다.'},
+   amber:{tag:'주황 · 살펴볼 때',h:'지친 신호가 쌓이고 있을 수 있습니다',d:'잠깐 멈춰서 무엇이 나를 지치게 하는지 살펴볼 때입니다. 쉬는 방법을 하나라도 미리 정해 두면 도움이 됩니다.'},
+   red:{tag:'빨강 · 회복이 먼저',h:'지금은 회복이 먼저 필요한 때일 수 있습니다',d:'혼자 버티기보다, 믿을 만한 사람이나 가까운 전문가와 지금 상태를 이야기해 보시길 권합니다.'}}[lv];
+  const pos=Math.min(100,Math.max(0,(m-1)/4*100));
+  const r=$('#batRes');r.className='result '+lv;
+  r.innerHTML=`<span class="tag">${T.tag}</span><h3>${T.h}</h3><p>${T.d}</p><div class="meter" role="img" aria-label="평균 ${m.toFixed(2)}점, 5점 만점"><i style="left:${pos}%"></i></div><div class="scale"><span>1</span><span>평균 ${m.toFixed(2)}점</span><span>5</span></div>
+  <p class="sm">이 결과는 지금의 나를 돌아보는 참고이며, 진단이나 치료가 필요하다는 뜻은 아닙니다. 힘든 상태가 오래 이어진다면 가까운 전문기관과 이야기 나눠 보시길&nbsp;권합니다.</p><p style="margin-top:16px">우리 팀도 함께 돌아보고 싶다면, 소진을 미리 알아차리고 회복하는 방법을 다루는 교육이&nbsp;있습니다.</p><div class="btns"><a class="btn solid" href="burnout.html">번아웃 예방 교육 보기</a><a class="btn line" href="${askUrl('번아웃 예방')}">이 주제로 문의하기</a></div>`;
+  r.hidden=false;r.scrollIntoView({behavior:'smooth',block:'nearest'});});
+// ③ KOSS-SF2 (KOSHA GUIDE E-G-2-2025 별표3) - 문항 원문, r=역채점(4-3-2-1), 영역 환산점수=(합-문항수)/(최고합-문항수)×100, 총점=7영역 평균
+const JOB=[
+ {t:'나는 일이 많아 항상 시간에 쫓기며 일한다.',d:0},{t:'업무량이 현저하게 증가하였다.',d:0},{t:'업무수행 중에 충분한 휴식(짬)이 주어진다.',d:0,r:1},{t:'여러 가지 일을 동시에 해야 한다.',d:0},
+ {t:'내 업무는 창의력을 필요로 한다.',d:1,r:1},{t:'내 업무를 수행하기 위해서는 높은 수준의 기술이나 지식이 필요하다.',d:1,r:1},{t:'작업시간, 업무수행과정에서 내가 스스로 결정할 권한이 주어진다.',d:1,r:1},{t:'나의 업무량과 작업스케줄을 스스로 조절할 수 있다.',d:1,r:1},
+ {t:'나의 상사는 업무를 수행하는데 도움을 준다.',d:2,r:1},{t:'나의 동료는 업무를 수행하는데 도움을 준다.',d:2,r:1},{t:'직장에서 내가 힘들 때 내가 힘들다는 것을 알아주고 이해해주는 사람이 있다.',d:2,r:1},
+ {t:'직장사정이 불안하여 미래가 불확실하다.',d:3},{t:'나의 근무조건이나 상황에 바람직하지 못한 변화(예, 구조조정)가 있었거나 있을 것으로 예상된다.',d:3},
+ {t:'우리 직장은 근무평가, 인사제도(예, 승진, 부서배치) 등의 정책결정과정이 공정하고 합리적이다.',d:4,r:1},{t:'업무수행에 필요한 인원, 공간, 시설, 장비, 훈련 등의 지원이 이루어지고 있다.',d:4,r:1},{t:'우리 부서와 타 부서 간에는 마찰이 없고 업무협조가 잘 이루어진다.',d:4,r:1},{t:'업무수행과정에 나의 생각을 반영할 수 있는 기회와 통로가 있다.',d:4,r:1},
+ {t:'내가 쏟는 노력과 업적을 고려할 때, 나는 직장에서 제대로 존중과 신임을 받고 있다.',d:5,r:1},{t:'내 사정이 앞으로 더 좋아질 것을 생각하면 힘든 줄 모르고 일하게 된다.',d:5,r:1},{t:'나의 능력을 개발하고 발휘할 수 있는 기회가 주어진다.',d:5,r:1},
+ {t:'회식자리가 불편하다.',d:6},{t:'기준이나 일관성이 없는 상태로 업무지시를 받는다.',d:6},{t:'직장의 분위기가 권위적이고 수직적이다.',d:6},{t:'남성, 여성이라는 성적인 차이로 불이익을 받는다.',d:6}];
+// 별표5 참고치: 하위25%·하위26~50%·상위26~50% 구간의 위쪽 끝값 (-1 = 해당 구간 없음)
+const DOM=[
+ {n:'직무요구',m:'점수가 높을수록 직무요구도가 상대적으로 높다.',M:[41.6,50.0,58.3],F:[50.0,58.3,66.6],k:'burnout'},
+ {n:'직무자율 (직무자율성 결여)',m:'점수가 높을수록 직무자율성이 상대적으로 낮다.',M:[41.6,50.0,66.6],F:[50.0,58.3,66.6],k:'ta'},
+ {n:'관계갈등 (사회적 지지 부족)',m:'점수가 높을수록 관계갈등이 상대적으로 크다.',M:[-1,33.3,44.4],F:[-1,33.3,44.4],k:'comm'},
+ {n:'직무불안정 (직업 불안정성)',m:'점수가 높을수록 직업이 상대적으로 불안정하다.',M:[33.3,50.0,66.6],F:[-1,33.3,50.0],k:'burnout'},
+ {n:'조직체계 (조직 불공정성)',m:'점수가 높을수록 조직이 상대적으로 체계적이지 않다.',M:[41.6,50.0,66.6],F:[41.6,50.0,66.6],k:'comm'},
+ {n:'보상 부적절',m:'점수가 높을수록 보상체계가 상대적으로 부적절하다.',M:[33.3,55.5,66.6],F:[44.4,55.5,66.6],k:'burnout'},
+ {n:'직장문화',m:'점수가 높을수록 직장문화에 대한 스트레스가 상대적으로 높다.',M:[33.3,41.6,50.0],F:[33.3,41.6,50.0],k:'comm'}];
+const TOT={M:[42.4,48.4,54.7],F:[44.4,50.0,55.6]};
+const BAND=['하위 25%','하위 26~50%','상위 26~50%','상위 25%'];
+const band=(v,q)=>v<=q[0]?0:v<=q[1]?1:v<=q[2]?2:3;
+build($('#jobQs'),JOB,['전혀 그렇지 않다','그렇지 않다','그렇다','매우 그렇다'],'j');
+{const btn=$('#jobGo'),left=$('#jobLeft'),n=JOB.length;const upd=()=>{const done=[...Array(n).keys()].filter(i=>document.querySelector(`input[name="j${i}"]:checked`)).length;const sx=!!document.querySelector('input[name="jsex"]:checked');btn.disabled=done<n||!sx;left.textContent=!sx&&done===n?'비교 기준을 골라 주세요':done<n?`${n-done}문항 남았습니다`:'';};document.addEventListener('change',e=>{if(e.target.name&&/^j/.test(e.target.name))upd();});upd();}
+$('#jobGo').addEventListener('click',()=>{const g=document.querySelector('input[name="jsex"]:checked').value==='m'?'M':'F';
+  const sum=DOM.map(()=>0),cnt=DOM.map(()=>0);
+  JOB.forEach((q,i)=>{const v=val('j',i);sum[q.d]+=q.r?4-v:v+1;cnt[q.d]++;});
+  const sc=DOM.map((d,i)=>Math.round((sum[i]-cnt[i])/(cnt[i]*4-cnt[i])*1000)/10);
+  const tot=Math.round(sc.reduce((a,b)=>a+b,0)/7*10)/10,tb=band(tot,TOT[g]);
+  const bs=DOM.map((d,i)=>band(sc[i],d[g]));
+  const lv=tb<=1?'green':tb===2?'amber':'red';
+  const H=['한국 근로자 평균보다 낮은 편입니다','한국 근로자 평균에 가깝거나 조금 낮은 편입니다','한국 근로자 평균보다 조금 높은 편입니다','한국 근로자와 비교해 높은 편입니다'][tb];
+  const rows=DOM.map((d,i)=>`<tr${bs[i]===3?' class="hi"':''}><th scope="row">${d.n}<small>${d.m}</small></th><td class="num">${sc[i].toFixed(1)}</td><td>${BAND[bs[i]]}</td></tr>`).join('');
+  const hi=DOM.map((d,i)=>({d,b:bs[i],s:sc[i]})).filter(x=>x.b>=2).sort((a,b)=>b.b-a.b||b.s-a.s);
+  const ks=[...new Set(hi.map(x=>x.d.k))].slice(0,2);
+  const links=ks.length?`<p style="margin-top:18px">상대적으로 높게 나온 영역과 이어지는 교육입니다.</p><div class="btns">${ks.map((k,j)=>`<a class="btn ${j?'line':'solid'}" href="${TOPIC[k].u}">${TOPIC[k].n} 교육 보기</a>`).join('')}<a class="btn line" href="${askUrl(TOPIC[ks[0]].n)}">문의하기</a></div>`:`<div class="btns"><a class="btn line" href="courses.html">전체 과정 보기</a></div>`;
+  const r=$('#jobRes');r.className='result '+lv;
+  r.innerHTML=`<span class="tag">총점 ${tot.toFixed(1)}점 · ${BAND[tb]}</span><h3>${H}</h3><p>일의 양, 자율, 관계, 조직 문화처럼 일하는 환경에서 오는 스트레스 요인을 살펴본 결과입니다. 영역별로 보면 이렇습니다.</p>
+  <table class="dom"><thead><tr><th>영역</th><th>점수</th><th>한국 근로자 중</th></tr></thead><tbody>${rows}</tbody></table>
+  <p class="sm">점수가 높다는 것은 비교 집단보다 해당 스트레스 요인에 상대적으로 더 많이 노출되어 있다는 뜻이며, 반드시 스트레스 증상이 나타난다는 뜻은 아닙니다. 진단이나 치료가 필요하다는 뜻도&nbsp;아닙니다.</p>${links}`;
+  r.hidden=false;r.scrollIntoView({behavior:'smooth',block:'nearest'});});
+</script>
+</body>
+</html>

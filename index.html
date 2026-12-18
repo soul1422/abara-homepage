@@ -609,6 +609,7 @@ p,dd,li,blockquote,figcaption,.meta,h1,h2,h3,summary{text-wrap:balance}
 .topics .ar{color:var(--green);font-size:18px}
 @media (max-width:860px){.topics ul{grid-template-columns:1fr 1fr}.topics li:nth-child(3){border-left:0}.topics li:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:480px){.topics ul{grid-template-columns:1fr}.topics li+li{border-left:0;border-top:1px solid var(--line)}}
+.check-more{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.check-more span{font-size:14px;color:#B9D3C4}
 </style>
 </head>
 <body>
@@ -711,6 +712,7 @@ p,dd,li,blockquote,figcaption,.meta,h1,h2,h3,summary{text-wrap:balance}
       <span class="label"><span class="sec">§ 01</span>30초 돌아보기</span>
       <h2>지난 한&nbsp;주,<br>이런 순간이 있었나요?</h2>
       <p class="after"><b>우리 구성원들에게도 이런 30초가 있었을까요?</b></p>
+      <p class="check-more"><a class="btn line" href="check.html">간편 점검 해 보기 <span class="ar">→</span></a><span>교육 찾기 · 번아웃 지수 · 직무 스트레스 지수</span></p>
     </div>
     <ul class="qs rv d1">
       <li><label class="tick-wrap"><button class="tick" type="button" aria-pressed="false" aria-label="해당"><svg viewBox="0 0 16 16" fill="none" stroke="#2B5240" stroke-width="2.4"><path d="M3 8.5l3.2 3L13 4.5"/></svg></button>쉬는 날에도 일 생각이 꺼지지 않았다</label></li>
@@ -996,6 +998,8 @@ catch(_){say('전송이 되지 않았습니다. abara_lab@naver.com으로 보내
 finally{btn.disabled=false;}
 });
 document.getElementById('route').addEventListener('change',e=>{document.getElementById('routeEtc').hidden=e.target.value!=='기타';});
+// 12-18 1분 점검에서 '이 주제로 문의하기'로 오면 주제 칸을 미리 채운다
+{const t=new URLSearchParams(location.search).get('topic');const el=document.getElementById('topic');if(t&&el&&!el.value)el.value=t.slice(0,60);}
 
 // 12-03 현장 영상 띠: 소리 없이 흐르다가, 소리를 켜면 왼쪽 카드부터 한 편씩 차례로 재생
 (function(){const tr=document.getElementById('fbTrack'),b=document.getElementById('fieldSnd');if(!tr||!b)return;
